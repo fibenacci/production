@@ -21,7 +21,7 @@
         "phpstan/phpstan-doctrine": "^0.12.34",
         "phpstan/phpstan-phpunit": "^0.12.19",
         "phpstan/phpstan-symfony": "^0.12.33",
-        "phpunit/phpunit": "8.5.8",
+        "phpunit/phpunit": "8.5.52",
         "psalm/plugin-phpunit": "^0.15.1",
         "psalm/plugin-symfony": "^2.3.0",
         "symfony/debug-bundle": "^5.2",
